@@ -28,7 +28,7 @@ The goal of this repository is to:
 - SSH access compromise  
 - security misconfiguration analysis  
 
-📁 [Sunset Lab](./sunset)
+📁 [Sunset Lab](./Sunset-Lab/report.md)
 
 *(More labs will be added as I continue learning.)*
 
